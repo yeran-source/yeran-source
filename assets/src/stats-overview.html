@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>stats</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1200px;
+      height: 196px;
+      overflow: hidden;
+      background: #f3e8ff;
+    }
+    .card {
+      box-sizing: border-box;
+      width: 1200px;
+      height: 196px;
+      padding: 24px 28px;
+      border-radius: 28px;
+      background: linear-gradient(180deg, #f8f3ff 0%, #efe4ff 100%);
+      border: 2px solid #d8b4fe;
+      font-family: "WenQuanYi Micro Hei", "Noto Sans CJK SC", sans-serif;
+      color: #3b0764;
+    }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 24px;
+      color: #4c1d95;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .item {
+      background: #f3e8ff;
+      border: 1px solid #d8b4fe;
+      border-radius: 18px;
+      padding: 14px 16px;
+    }
+    .label {
+      margin: 0 0 6px;
+      font-size: 14px;
+      color: #6d28d9;
+      font-weight: 700;
+    }
+    .value {
+      margin: 0;
+      font-size: 22px;
+      color: #3b0764;
+      font-weight: 700;
+    }
+    .note {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: #5b21b6;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>GitHub overview</h2>
+    <div class="grid">
+      <div class="item">
+        <p class="label">Public projects</p>
+        <p class="value">4</p>
+        <p class="note">hardware &amp; tools</p>
+      </div>
+      <div class="item">
+        <p class="label">Main languages</p>
+        <p class="value">C · Python</p>
+        <p class="note">TypeScript too</p>
+      </div>
+      <div class="item">
+        <p class="label">Focus</p>
+        <p class="value">Embedded</p>
+        <p class="note">STM32 &amp; host apps</p>
+      </div>
+      <div class="item">
+        <p class="label">Currently</p>
+        <p class="value">Learning</p>
+        <p class="note">hardware basics</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

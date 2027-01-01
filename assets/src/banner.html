@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>banner</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1200px;
+      height: 320px;
+      overflow: hidden;
+      background: #f3e8ff;
+    }
+    .banner {
+      position: relative;
+      width: 1200px;
+      height: 320px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(167, 139, 250, 0.35), transparent 28%),
+        radial-gradient(circle at 12% 88%, rgba(196, 181, 253, 0.55), transparent 32%),
+        linear-gradient(135deg, #f7f1ff 0%, #efe4ff 48%, #e4d4ff 100%);
+      font-family: "WenQuanYi Micro Hei", "Noto Sans CJK SC", sans-serif;
+      color: #3b0764;
+    }
+    svg.circuit {
+      position: absolute;
+      inset: 0;
+      width: 1200px;
+      height: 320px;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      height: 320px;
+      padding: 0 56px;
+      gap: 36px;
+      box-sizing: border-box;
+    }
+    .mark {
+      flex: 0 0 132px;
+      width: 132px;
+      height: 132px;
+      border-radius: 36px;
+      background: linear-gradient(160deg, #7c3aed 0%, #5b21b6 100%);
+      color: #f5f3ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -2px;
+      box-shadow: 0 12px 28px rgba(91, 33, 182, 0.22);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 42px;
+      line-height: 1.15;
+      color: #3b0764;
+      font-weight: 700;
+    }
+    .lead {
+      margin: 0 0 14px;
+      font-size: 22px;
+      color: #4c1d95;
+      font-weight: 600;
+    }
+    .meta {
+      margin: 0;
+      font-size: 18px;
+      color: #5b21b6;
+    }
+    .bio {
+      margin: 12px 0 0;
+      font-size: 16px;
+      color: #4c1d95;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <svg class="circuit" viewBox="0 0 1200 320" aria-hidden="true">
+      <g fill="none" stroke="#a78bfa" stroke-width="2" opacity="0.45">
+        <path d="M760 36 H980 V92 H1120" />
+        <path d="M820 320 V236 H1040 V180 H1180" />
+        <path d="M700 160 H860 V120" />
+        <circle cx="980" cy="92" r="6" fill="#c4b5fd" stroke="none" />
+        <circle cx="1040" cy="180" r="6" fill="#c4b5fd" stroke="none" />
+        <circle cx="860" cy="120" r="6" fill="#c4b5fd" stroke="none" />
+        <rect x="1096" y="78" width="28" height="28" rx="4" />
+        <rect x="1160" y="166" width="24" height="24" rx="4" />
+      </g>
+    </svg>
+    <div class="content">
+      <div class="mark">Y</div>
+      <div>
+        <h1>Hi there, I'm yeran-source</h1>
+        <p class="lead">Learning hardware and embedded systems</p>
+        <p class="meta">闽南师范大学 · 电子信息 · 大二</p>
+        <p class="bio">Doing something that we can live better</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
